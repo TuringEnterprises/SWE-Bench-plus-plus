@@ -732,7 +732,7 @@ def get_dataset_from_preds(
                 / run_id
                 / prediction["model_name_or_path"].replace("/", "__")
                 / prediction[KEY_INSTANCE_ID]
-                / "test_output.txt"
+                / LOG_TEST_OUTPUT
             )
             if test_output_file.exists():
                 test_output_ids.add(instance[KEY_INSTANCE_ID])
